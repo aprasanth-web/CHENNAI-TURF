@@ -1,0 +1,31 @@
+
+
+.booking-container {
+  width: 350px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ff009d;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+  h2 {
+    margin-bottom: 15px;
+  }
+
+  select, input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ffffff;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+    background: rgba(0, 115, 255, 0.951);
+    color: white;
+    border: none;
+    border-radius: 6px;
+  }
+}  
